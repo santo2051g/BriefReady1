@@ -24,14 +24,14 @@ export default function AuthPage({ onAuth }) {
   return (
     <div className="auth-backdrop">
       <div className="auth-card">
-        <div className="brand" style={{ justifyContent: 'center', marginBottom: 28 }}>
+        <div className="brand" style={{ justifyContent: 'center', marginBottom: 32 }}>
           <span className="brand-icon">
-            <svg width={25} height={25} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round"><path d="M5 3h9l5 5v13H5z M14 3v6h5 M8 14l3 3 5-6"/></svg>
+            <svg width={22} height={22} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M5 3h9l5 5v13H5z M14 3v6h5 M8 14l3 3 5-6"/></svg>
           </span>
           <div>Brief<span>Ready</span><small>REQUIREMENTS STUDIO</small></div>
         </div>
-        <h2 style={{ textAlign: 'center', marginBottom: 6 }}>{mode === 'login' ? 'Sign in' : 'Create account'}</h2>
-        <p style={{ textAlign: 'center', marginBottom: 24 }}>{mode === 'login' ? 'Welcome back to your workspace.' : 'Start your BriefReady workspace.'}</p>
+        <h2 style={{ textAlign: 'center', marginBottom: 6 }}>{mode === 'login' ? 'Welcome back' : 'Create account'}</h2>
+        <p style={{ textAlign: 'center', marginBottom: 24 }}>{mode === 'login' ? 'Sign in to your workspace.' : 'Start your BriefReady workspace.'}</p>
         <form onSubmit={submit}>
           {mode === 'register' && (
             <label className="field">Name
@@ -49,7 +49,7 @@ export default function AuthPage({ onAuth }) {
             {mode === 'login' ? 'Sign in' : 'Create account'}
           </button>
         </form>
-        <p style={{ textAlign: 'center', marginTop: 20, fontSize: 13 }}>
+        <p style={{ textAlign: 'center', marginTop: 20, fontSize: 15 }}>
           {mode === 'login' ? "Don't have an account? " : 'Already have an account? '}
           <button className="text-btn" type="button" onClick={toggle}>
             {mode === 'login' ? 'Register' : 'Sign in'}
